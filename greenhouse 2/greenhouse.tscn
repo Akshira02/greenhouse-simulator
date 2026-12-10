@@ -17,7 +17,8 @@ size = Vector3(8.098145, 0.2, 5.543335)
 [node name="Greenhouse" type="Node3D" unique_id=841029809]
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1712809315]
-transform = Transform3D(1, 0, 0, 0, 0.81915206, 0.57357645, 0, -0.57357645, 0.81915206, 0, 7, 10)
+transform = Transform3D(1, 0, 0, 0, 0.98927236, -0.14608303, 0, 0.14608303, 0.98927236, -3, 1, 10)
+fov = 40.1
 
 [node name="Plants" type="Node3D" parent="." unique_id=809923407]
 
