@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://demdlddfn3w5r"]
+
+[ext_resource type="Script" uid="uid://dp5mqr4the6sa" path="res://plant.gd" id="1_t03al"]
+
+[node name="Plant" type="Node3D" unique_id=2104456409]
+script = ExtResource("1_t03al")
+
+[node name="Pot" type="Node3D" parent="." unique_id=1071931533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="PlantModel" type="Node3D" parent="." unique_id=397376083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)

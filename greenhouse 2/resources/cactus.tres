@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="PlantData" format=3 uid="uid://h78qa2q7bk7p"]
+
+[ext_resource type="Script" uid="uid://cwpcvge5hro0n" path="res://scripts/plant_data.gd" id="1_wkgbp"]
+
+[resource]
+script = ExtResource("1_wkgbp")
+ideal_water = 20.0
+ideal_sunlight = 90.0
+ideal_temperature = 85.0
+growth_speed = 8.0
+plant_name = "Cactus"
+metadata/_custom_type_script = "uid://cwpcvge5hro0n"
